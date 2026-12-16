@@ -1,0 +1,56 @@
+[
+  {
+    "id": "9ab474db-123f-4e34-81f4-79264dafe9f5",
+    "title": "Finish the workshop presentation",
+    "category": "Work",
+    "priority": "High",
+    "dueDate": "2026-12-16",
+    "completed": false,
+    "createdAt": "2026-12-16T11:12:10.547Z"
+  },
+  {
+    "id": "0f220d43-5bde-476d-ac3e-00c3a71ae7d3",
+    "title": "Review JavaScript fundamentals",
+    "category": "Learning",
+    "priority": "Medium",
+    "dueDate": "2026-12-17",
+    "completed": false,
+    "createdAt": "2026-12-16T11:12:10.547Z"
+  },
+  {
+    "id": "8c5196b0-1a7a-4099-9973-b32994470640",
+    "title": "Build the TaskFlow interface",
+    "category": "Personal",
+    "priority": "High",
+    "dueDate": "2026-12-19",
+    "completed": false,
+    "createdAt": "2026-12-16T11:12:10.547Z"
+  },
+  {
+    "id": "4e2c2369-d1e4-4f18-8c8b-fdcdf95dec08",
+    "title": "Prepare the GitHub repository",
+    "category": "Work",
+    "priority": "Low",
+    "dueDate": "2026-12-21",
+    "completed": false,
+    "createdAt": "2026-12-16T11:12:10.547Z"
+  },
+  {
+    "id": "9dbf3cd7-0d9f-4a1a-950b-ca97ca443b9e",
+    "title": "Complete the React exercises",
+    "category": "Learning",
+    "priority": "Medium",
+    "dueDate": "2026-12-15",
+    "completed": false,
+    "createdAt": "2026-12-16T11:12:10.547Z"
+  },
+  {
+    "id": "7a7a6534-5b65-4643-bbba-83f7e97061b8",
+    "title": "Plan the week ahead",
+    "category": "Personal",
+    "priority": "Low",
+    "dueDate": "2026-12-14",
+    "completed": true,
+    "createdAt": "2026-12-16T11:12:10.547Z"
+  }
+]
